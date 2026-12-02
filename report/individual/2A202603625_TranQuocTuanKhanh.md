@@ -5,7 +5,7 @@
 - Họ và tên: Trần Quốc Tuấn Khanh
 - MSSV: 2A202603625
 - Link repo: https://github.com/VictorUIT/K5-L3B-Track3-DAY18-TranQuocTuanKhanh-2A202603625-MemorySystems4Agent
-- Commit code đã chạy: `[điền hash commit nộp bài]` (log trong `lab/results/` được tạo từ đúng working tree của commit này)
+- Commit code đã chạy: `8bb323d` (`8bb323d6f9422cf110ddb733e93e90b92b9c37e8`) — log trong `lab/results/` được tạo từ đúng code của commit này
 - Môi trường: Python 3.12.10, Windows 11 Pro (10.0.26200), chạy offline, không API key.
 - Cài đặt và chạy (từ root repo):
 
